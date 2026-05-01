@@ -1,0 +1,3 @@
+,number,value,datetime_start,datetime_complete,duration,params_batch_size,params_clip_range,params_ent_coef,params_gae_lambda,params_gamma,params_learning_rate,params_max_grad_norm,params_n_epochs,params_n_steps,params_vf_coef,state
+0,0,0.05643,2023-08-25 09:54:24.245900,2023-08-25 09:54:26.707388,0 days 00:00:02.461488,256,0.1,0.005050803498339044,0.95,1.0,0.0004927283517006,2,1,128,0.22124772161765716,COMPLETE
+1,1,,2023-08-25 09:54:26.707795,2023-08-25 09:55:38.955630,0 days 00:01:12.247835,8,0.2,2.5559631515917796e-06,0.95,0.99,0.022126733971592264,1,10,1024,0.7772133863903526,FAIL

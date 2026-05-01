@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GitSharedSettings">
+    <option name="FORCE_PUSH_PROHIBITED_PATTERNS">
+      <list>
+        <option value="master" />
+      </list>
+    </option>
+  </component>
+  <component name="VcsDirectoryMappings">
+    <mapping directory="$PROJECT_DIR$/Model_Generalization_Code_supplement" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/alm" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cvar-algorithms" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cvar-algorithms/PyGame-Learning-Environment" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/cvar-algorithms/baselines" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/mbdrl" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/tcrl" vcs="Git" />
+    <mapping directory="$PROJECT_DIR$/twosteps_neurips2021" vcs="Git" />
+  </component>
+</project>
